@@ -1,84 +1,14 @@
 {
   "leaderboard": [
     {
-      "name": "claude",
-      "label": "Claude",
-      "accent": "orange",
-      "total_equity": 99865.69,
-      "total_ret_pct": -0.13,
-      "portfolio_value": 96637.84,
-      "cost_basis": 101883.31,
-      "ret_pct": -5.15,
-      "days_first": 29,
-      "n_positions": 5,
-      "cash": 3227.85,
-      "spent_usd": 3.09,
-      "budget_usd": 10.0,
-      "budget_pct": 30.9,
-      "positions": [
-        {
-          "ticker": "NVDA",
-          "qty": 165.6983,
-          "avg_entry_price": 142.25,
-          "current_price": 152.55,
-          "market_value": 25277.27,
-          "cost_basis": 23571.21,
-          "pl_usd": 1706.06,
-          "pl_pct": 7.24
-        },
-        {
-          "ticker": "META",
-          "qty": 37.9591,
-          "avg_entry_price": 703.92,
-          "current_price": 633.47,
-          "market_value": 24045.95,
-          "cost_basis": 26720.12,
-          "pl_usd": -2674.17,
-          "pl_pct": -10.01
-        },
-        {
-          "ticker": "GOOGL",
-          "qty": 79.1263,
-          "avg_entry_price": 351.24,
-          "current_price": 295.16,
-          "market_value": 23354.92,
-          "cost_basis": 27792.03,
-          "pl_usd": -4437.11,
-          "pl_pct": -15.97
-        },
-        {
-          "ticker": "MSFT",
-          "qty": 33.9058,
-          "avg_entry_price": 510.24,
-          "current_price": 487.2,
-          "market_value": 16518.91,
-          "cost_basis": 17299.98,
-          "pl_usd": -781.07,
-          "pl_pct": -4.51
-        },
-        {
-          "ticker": "TSLA",
-          "qty": 17.9846,
-          "avg_entry_price": 361.42,
-          "current_price": 413.73,
-          "market_value": 7440.79,
-          "cost_basis": 6499.97,
-          "pl_usd": 940.82,
-          "pl_pct": 14.47
-        }
-      ],
-      "is_leveraged": false,
-      "rank": 1
-    },
-    {
       "name": "gemini",
       "label": "Gemini",
       "accent": "blue",
-      "total_equity": 99059.81,
-      "total_ret_pct": -0.94,
-      "portfolio_value": 98132.49,
+      "total_equity": 100326.53,
+      "total_ret_pct": 0.33,
+      "portfolio_value": 99399.21,
       "cost_basis": 116295.14,
-      "ret_pct": -15.62,
+      "ret_pct": -14.53,
       "days_first": 26,
       "n_positions": 4,
       "cash": 927.32,
@@ -90,41 +20,101 @@
           "ticker": "AMZN",
           "qty": 109.1063,
           "avg_entry_price": 247.47,
-          "current_price": 258.74,
-          "market_value": 28230.16,
+          "current_price": 263.07,
+          "market_value": 28702.59,
           "cost_basis": 26999.99,
-          "pl_usd": 1230.17,
-          "pl_pct": 4.56
+          "pl_usd": 1702.6,
+          "pl_pct": 6.31
         },
         {
           "ticker": "AVGO",
           "qty": 77.6787,
           "avg_entry_price": 358.78,
-          "current_price": 324.3,
-          "market_value": 25191.22,
+          "current_price": 339.17,
+          "market_value": 26345.91,
           "cost_basis": 27869.58,
-          "pl_usd": -2678.36,
-          "pl_pct": -9.61
+          "pl_usd": -1523.67,
+          "pl_pct": -5.47
         },
         {
           "ticker": "GOOGL",
           "qty": 84.5784,
           "avg_entry_price": 365.27,
-          "current_price": 295.16,
-          "market_value": 24964.16,
+          "current_price": 292.96,
+          "market_value": 24778.51,
           "cost_basis": 30894.22,
-          "pl_usd": -5930.06,
-          "pl_pct": -19.19
+          "pl_usd": -6115.71,
+          "pl_pct": -19.8
         },
         {
           "ticker": "NVDA",
           "qty": 129.4458,
           "avg_entry_price": 235.86,
-          "current_price": 152.55,
-          "market_value": 19746.95,
+          "current_price": 151.2,
+          "market_value": 19572.2,
           "cost_basis": 30531.35,
-          "pl_usd": -10784.4,
-          "pl_pct": -35.32
+          "pl_usd": -10959.15,
+          "pl_pct": -35.89
+        }
+      ],
+      "is_leveraged": false,
+      "rank": 1
+    },
+    {
+      "name": "claude",
+      "label": "Claude",
+      "accent": "orange",
+      "total_equity": 99138.25,
+      "total_ret_pct": -0.86,
+      "portfolio_value": 97366.67,
+      "cost_basis": 104276.29,
+      "ret_pct": -6.63,
+      "days_first": 29,
+      "n_positions": 4,
+      "cash": 1771.58,
+      "spent_usd": 3.1,
+      "budget_usd": 10.0,
+      "budget_pct": 31.1,
+      "positions": [
+        {
+          "ticker": "NVDA",
+          "qty": 165.6983,
+          "avg_entry_price": 142.25,
+          "current_price": 151.2,
+          "market_value": 25053.58,
+          "cost_basis": 23571.21,
+          "pl_usd": 1482.37,
+          "pl_pct": 6.29
+        },
+        {
+          "ticker": "MSFT",
+          "qty": 52.6207,
+          "avg_entry_price": 497.77,
+          "current_price": 472.88,
+          "market_value": 24883.0,
+          "cost_basis": 26192.93,
+          "pl_usd": -1309.93,
+          "pl_pct": -5.0
+        },
+        {
+          "ticker": "META",
+          "qty": 37.9591,
+          "avg_entry_price": 703.92,
+          "current_price": 638.82,
+          "market_value": 24248.85,
+          "cost_basis": 26720.12,
+          "pl_usd": -2471.27,
+          "pl_pct": -9.25
+        },
+        {
+          "ticker": "GOOGL",
+          "qty": 79.1263,
+          "avg_entry_price": 351.24,
+          "current_price": 292.96,
+          "market_value": 23181.24,
+          "cost_basis": 27792.03,
+          "pl_usd": -4610.79,
+          "pl_pct": -16.59
         }
       ],
       "is_leveraged": false,
@@ -134,57 +124,57 @@
       "name": "chatgpt",
       "label": "ChatGPT",
       "accent": "emerald",
-      "total_equity": 90601.01,
-      "total_ret_pct": -9.4,
-      "portfolio_value": 77726.82,
-      "cost_basis": 89454.82,
-      "ret_pct": -13.11,
-      "days_first": 61,
+      "total_equity": 90093.85,
+      "total_ret_pct": -9.91,
+      "portfolio_value": 69763.97,
+      "cost_basis": 72311.93,
+      "ret_pct": -3.52,
+      "days_first": 62,
       "n_positions": 4,
-      "cash": 12874.19,
-      "spent_usd": 1.67,
+      "cash": 20329.88,
+      "spent_usd": 1.68,
       "budget_usd": 10.0,
-      "budget_pct": 16.7,
+      "budget_pct": 16.8,
       "positions": [
-        {
-          "ticker": "MSFT",
-          "qty": 44.208,
-          "avg_entry_price": 552.79,
-          "current_price": 487.2,
-          "market_value": 21538.15,
-          "cost_basis": 24437.78,
-          "pl_usd": -2899.63,
-          "pl_pct": -11.87
-        },
         {
           "ticker": "AMZN",
           "qty": 80.3049,
           "avg_entry_price": 249.05,
-          "current_price": 258.74,
-          "market_value": 20778.08,
+          "current_price": 263.07,
+          "market_value": 21125.8,
           "cost_basis": 20000.0,
-          "pl_usd": 778.08,
-          "pl_pct": 3.89
+          "pl_usd": 1125.8,
+          "pl_pct": 5.63
         },
         {
-          "ticker": "NVDA",
-          "qty": 132.9619,
-          "avg_entry_price": 225.76,
-          "current_price": 152.55,
-          "market_value": 20283.34,
-          "cost_basis": 30017.08,
-          "pl_usd": -9733.74,
-          "pl_pct": -32.43
+          "ticker": "MSFT",
+          "qty": 44.208,
+          "avg_entry_price": 552.79,
+          "current_price": 472.88,
+          "market_value": 20904.87,
+          "cost_basis": 24437.78,
+          "pl_usd": -3532.91,
+          "pl_pct": -14.46
         },
         {
           "ticker": "AAPL",
           "qty": 42.7323,
           "avg_entry_price": 351.02,
-          "current_price": 354.0,
-          "market_value": 15127.25,
+          "current_price": 351.17,
+          "market_value": 15006.32,
           "cost_basis": 14999.96,
-          "pl_usd": 127.29,
-          "pl_pct": 0.85
+          "pl_usd": 6.36,
+          "pl_pct": 0.04
+        },
+        {
+          "ticker": "GOOGL",
+          "qty": 43.442,
+          "avg_entry_price": 296.35,
+          "current_price": 292.96,
+          "market_value": 12726.98,
+          "cost_basis": 12874.19,
+          "pl_usd": -147.21,
+          "pl_pct": -1.14
         }
       ],
       "is_leveraged": false,
@@ -193,40 +183,40 @@
   ],
   "today_decisions": {
     "chatgpt": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "ai": "chatgpt",
       "label": "ChatGPT",
-      "action": "BUY",
-      "ticker": "GOOGL",
-      "amount": 12874.19,
-      "reason": "Momentum breakout plus value combo\u2014add GOOGL exposure into AI rotation; tactical buy on strength.",
+      "action": "SELL",
+      "ticker": "NVDA",
+      "amount": null,
+      "reason": "Trim NVDA overweight to lock gains and redeploy into MSFT/GOOGL; reduces concentration risk.",
       "confidence": 4,
-      "nav_before": 90787.2,
-      "cash_before": 12874.19,
+      "nav_before": 90865.65,
+      "cash_before": 0.0,
       "research": {
         "candidates": [
           {
-            "ticker": "MSFT",
-            "bull": "Extremely oversold (RSI ~20) after a sharp pullback\u2014short-term mean reversion or bounce is likely if broad tech stabilizes.",
-            "bear": "Weakness in cloud/AI spend or further rotation into competitors could push it lower; downside momentum has recently been strong.",
-            "lean": "BUY"
+            "ticker": "NVDA",
+            "bull": "Valuation looks compelling (forward P/E ~9.4) with >100% revenue growth and dominant AI GPU moat that supports a strong multi-quarter recovery.",
+            "bear": "High concentration risk, governance/headline sensitivity and choppy momentum mean more downside is possible before a sustained rebound.",
+            "lean": "SELL"
           },
           {
-            "ticker": "NVDA",
-            "bull": "After a volatile washout NVDA shows resumed buying (5d +21%) and secular AI demand supports higher long-term upside.",
-            "bear": "Inventory/oversupply concerns and headline-driven volatility could trigger another sharp leg down\u2014portfolio already carries a large NVDA exposure.",
-            "lean": "HOLD"
+            "ticker": "MSFT",
+            "bull": "Deeply oversold on momentum (RSI ~20) while fundamentals remain excellent (high margins, strong FCF, forward P/E ~19.6), offering a reasonable dip-buy opportunity.",
+            "bear": "Price has broken down over the last month and could continue lower if macro risk intensifies or earnings guidance disappoints.",
+            "lean": "BUY"
           },
           {
             "ticker": "GOOGL",
-            "bull": "Fresh breakout momentum (1d +7%, 5d +11%) and attractive valuation metrics (PE ~15, strong margins) give it a favorable risk/reward to add on strength.",
-            "bear": "Recent pop may be short-covering or event-driven; ad/cyclical weakness or profit-taking could erase gains quickly.",
+            "bull": "Positive short-term momentum (5d +6%) plus durable ad and cloud franchises make it a logical redeployment target for proceeds from trimming winners.",
+            "bear": "Ad sensitivity and macro risk could cap near-term gains; rotational flows may reverse quickly.",
             "lean": "BUY"
           }
         ],
-        "summary": "Market shows rotation into AI/mega-cap leaders; GOOGL\u2019s breakout combines value and momentum today while MSFT is a tactical oversold entry and NVDA is best left steady given current exposure.",
-        "preferred_action": "BUY",
-        "preferred_ticker": "GOOGL",
+        "summary": "Market shows rotation pressure: NVDA remains fundamentally strong but is an overweight, MSFT is a dip-buy on oversold signals, and GOOGL looks like a momentum redeployment target \u2014 sell NVDA to raise cash for selective buys.",
+        "preferred_action": "SELL",
+        "preferred_ticker": "NVDA",
         "tools_used": [
           {
             "name": "get_history",
@@ -243,74 +233,73 @@
             }
           },
           {
-            "name": "get_history",
+            "name": "get_financials",
             "args": {
-              "ticker": "GOOGL",
-              "days": 30
+              "ticker": "MSFT"
             }
           },
           {
             "name": "get_news",
             "args": {
-              "ticker": "MSFT",
+              "ticker": "NVDA",
               "n": 5
             }
           },
           {
             "name": "get_financials",
             "args": {
-              "ticker": "GOOGL"
+              "ticker": "NVDA"
             }
           }
         ]
       },
       "tokens": {
-        "input": 24757,
-        "output": 3553
+        "input": 21256,
+        "output": 4567
       },
-      "cost_usd": 0.0133,
+      "cost_usd": 0.0144,
       "order": {
-        "order_id": "6e3e3b98-a351-4bb8-8461-de9babbe704f",
-        "status": "accepted"
+        "order_id": "9937892b-233f-4e34-87b9-475bf26733b3",
+        "status": "orderstatus.pending_new"
       },
       "dry_run": false,
-      "submitted_at": "2026-12-01T04:01:41.598269+00:00"
+      "submitted_at": "2026-12-02T11:55:27.306832+00:00"
     },
     "claude": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "ai": "claude",
       "label": "Claude",
-      "action": "SELL",
-      "ticker": "TSLA",
-      "amount": null,
-      "reason": "RSI 61 overbought; trim $7.4k after 19.6% 5d run to redeploy into oversold MSFT.",
+      "action": "BUY",
+      "ticker": "MSFT",
+      "amount": 8892.94,
+      "reason": "RSI 20 = extreme oversold; 54 analysts +34% upside target; bottom-fish the capitulation.",
       "confidence": 4,
-      "nav_before": 99932.96,
-      "cash_before": 3227.85,
+      "nav_before": 100425.44,
+      "cash_before": 10664.51,
       "research": {
         "candidates": [
           {
             "ticker": "MSFT",
-            "bull": "Extreme oversold RSI 20, 31% upside to analyst mean target $636, 25.4 P/E with 41% profit margins and strong FCF, forcing function due to AI cap constraint.",
-            "bear": "Macro uncertainty persists; recent 10% selloff signals underlying weakness and regulatory risk from Huang DC testimony overlap.",
+            "bull": "RSI 20 = extreme oversold capitulation; 54 analysts mean target $636 (+34%); strong FCF and forward P/E 19.6x justify bottom-fishing on weakness.",
+            "bear": "Macro uncertainty persists and technicals can stay broken longer; Q1 guidance miss or AI spending slowdown could extend selloff.",
             "lean": "BUY"
           },
           {
-            "ticker": "TSLA",
-            "bull": "Up 19.64% in 5d with positive 3.43% yesterday, momentum phase intact for retail flows.",
-            "bear": "RSI 61.3 overbought signals exhaustion; risk of pullback after 19.64% 5d run; position is tactical, not fundamental.",
-            "lean": "SELL"
+            "ticker": "AVGO",
+            "bull": "RSI 52.5 showing clean momentum (+9% in 5d) without overbought extension; semiconductor tailwind and no technical excess.",
+            "bear": "Valuation not disclosed but already up sharply; rotation risk if tech cools; smaller universe position limits portfolio impact.",
+            "lean": "HOLD"
           },
           {
-            "ticker": "NVDA",
-            "bull": "Up 21.5% in 5d, RSI 39 offers room to 50 without overbought; core AI play with CEO visibility in DC.",
-            "bear": "Already 25% of portfolio; regulatory testimony could trigger uncertainty; valuation extended on sentiment rather than recent earnings.",
+            "ticker": "TSLA",
+            "bull": "Up 10% in 5 days with SpaceX merger chatter; I already trimmed at RSI 61 to redeploy, so tail-risk long here.",
+            "bear": "RSI 63 remains overbought; I already sold the dip yesterday for rebalance; re-entry at higher prices risks chasing.",
             "lean": "HOLD"
           }
         ],
-        "summary": "Cash constraint forces portfolio rebalancing: trim overbought TSLA ($7.4k, RSI 61) to redeploy into oversold MSFT ($487, RSI 20, 31% analyst upside).",
-        "preferred_action": "SELL",
-        "preferred_ticker": "TSLA",
+        "summary": "MSFT is deeply oversold (RSI 20, -11% from highs) with 54 analysts targeting +34% upside; AVGO shows clean momentum without extension; TSLA consolidates after a 19.6% run.",
+        "preferred_action": "BUY",
+        "preferred_ticker": "MSFT",
         "tools_used": [
           {
             "name": "read_own_trades",
@@ -329,14 +318,8 @@
           {
             "name": "get_news",
             "args": {
-              "ticker": "NVDA",
+              "ticker": "TSLA",
               "n": 3
-            }
-          },
-          {
-            "name": "get_analyst_ratings",
-            "args": {
-              "ticker": "MSFT"
             }
           },
           {
@@ -344,6 +327,12 @@
             "args": {
               "ticker": "MSFT",
               "days": 14
+            }
+          },
+          {
+            "name": "get_analyst_ratings",
+            "args": {
+              "ticker": "MSFT"
             }
           },
           {
@@ -355,19 +344,19 @@
         ]
       },
       "tokens": {
-        "input": 15812,
-        "output": 1977
+        "input": 11362,
+        "output": 1613
       },
-      "cost_usd": 0.0257,
+      "cost_usd": 0.0194,
       "order": {
-        "order_id": "55dd9502-f203-43b0-9764-6c080d72e5b4",
-        "status": "orderstatus.accepted"
+        "order_id": "66157efc-fec5-49e4-8e39-f6e26273d431",
+        "status": "pending_new"
       },
       "dry_run": false,
-      "submitted_at": "2026-12-01T04:23:11.743872+00:00"
+      "submitted_at": "2026-12-02T11:55:46.076441+00:00"
     },
     "gemini": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "ai": "gemini",
       "label": "Gemini",
       "action": "ERROR",
@@ -375,14 +364,14 @@
       "amount": null,
       "reason": "agent error: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'g",
       "confidence": null,
-      "nav_before": 99834.38,
+      "nav_before": 101159.69,
       "cash_before": 927.32,
       "research": null,
       "tokens": null,
       "cost_usd": 0.0,
       "order": null,
       "dry_run": false,
-      "submitted_at": "2026-12-01T04:50:00.289346+00:00"
+      "submitted_at": "2026-12-02T12:34:01.895367+00:00"
     }
   },
   "chart_series": [
@@ -1045,6 +1034,11 @@
           "date": "2026-12-01",
           "ret_pct": -9.4,
           "portfolio_value": 90601.01
+        },
+        {
+          "date": "2026-12-02",
+          "ret_pct": -9.91,
+          "portfolio_value": 90093.84
         }
       ],
       "is_benchmark": false
@@ -1708,6 +1702,11 @@
           "date": "2026-12-01",
           "ret_pct": -0.13,
           "portfolio_value": 99865.69
+        },
+        {
+          "date": "2026-12-02",
+          "ret_pct": -0.86,
+          "portfolio_value": 99138.24
         }
       ],
       "is_benchmark": false
@@ -2371,6 +2370,11 @@
           "date": "2026-12-01",
           "ret_pct": -0.94,
           "portfolio_value": 99059.81
+        },
+        {
+          "date": "2026-12-02",
+          "ret_pct": 0.33,
+          "portfolio_value": 100326.53
         }
       ],
       "is_benchmark": false
@@ -3034,6 +3038,11 @@
           "date": "2026-12-01",
           "ret_pct": -10.7,
           "portfolio_value": 89296.38
+        },
+        {
+          "date": "2026-12-02",
+          "ret_pct": -9.68,
+          "portfolio_value": 90315.31
         }
       ],
       "is_benchmark": true
@@ -3041,18 +3050,18 @@
   ],
   "tool_usage": {
     "chatgpt": {
-      "get_news": 158,
-      "get_history": 322,
-      "get_financials": 129,
+      "get_news": 159,
+      "get_history": 324,
+      "get_financials": 131,
       "get_analyst_ratings": 28,
       "read_own_trades": 2
     },
     "claude": {
-      "get_news": 196,
-      "read_own_trades": 124,
-      "get_history": 183,
-      "get_financials": 35,
-      "get_analyst_ratings": 141
+      "get_news": 198,
+      "read_own_trades": 125,
+      "get_history": 184,
+      "get_financials": 36,
+      "get_analyst_ratings": 142
     },
     "gemini": {
       "get_news": 225,
@@ -3063,8 +3072,8 @@
     }
   },
   "total_cost_per_ai": {
-    "chatgpt": 1.6657999999999997,
-    "claude": 3.0856,
+    "chatgpt": 1.6801999999999997,
+    "claude": 3.105,
     "gemini": 0.33820000000000006
   },
   "orders_per_ai": [
@@ -3073,6 +3082,32 @@
       "label": "ChatGPT",
       "accent": "emerald",
       "orders": [
+        {
+          "ai": "chatgpt",
+          "label": "ChatGPT",
+          "order_id": "9937892b-233f-4e34-87b9-475bf26733b3",
+          "side": "sell",
+          "symbol": "NVDA",
+          "filled_qty": 132.9619,
+          "filled_avg_price": 152.9,
+          "notional": 20329.88,
+          "status": "filled",
+          "submitted_at": "2026-12-02 11:55:27.277366+00:00",
+          "filled_at": "2026-12-02 14:31:00.364687+00:00"
+        },
+        {
+          "ai": "chatgpt",
+          "label": "ChatGPT",
+          "order_id": "6e3e3b98-a351-4bb8-8461-de9babbe704f",
+          "side": "buy",
+          "symbol": "GOOGL",
+          "filled_qty": 43.442,
+          "filled_avg_price": 296.3535,
+          "notional": 12874.18,
+          "status": "filled",
+          "submitted_at": "2026-12-01 09:01:24.680363+00:00",
+          "filled_at": "2026-12-01 14:34:20.605835+00:00"
+        },
         {
           "ai": "chatgpt",
           "label": "ChatGPT",
@@ -4549,6 +4584,32 @@
       "label": "Claude",
       "accent": "orange",
       "orders": [
+        {
+          "ai": "claude",
+          "label": "Claude",
+          "order_id": "66157efc-fec5-49e4-8e39-f6e26273d431",
+          "side": "buy",
+          "symbol": "MSFT",
+          "filled_qty": 18.7149,
+          "filled_avg_price": 475.18,
+          "notional": 8892.93,
+          "status": "filled",
+          "submitted_at": "2026-12-02 11:55:46.050004+00:00",
+          "filled_at": "2026-12-02 14:31:14.527922+00:00"
+        },
+        {
+          "ai": "claude",
+          "label": "Claude",
+          "order_id": "55dd9502-f203-43b0-9764-6c080d72e5b4",
+          "side": "sell",
+          "symbol": "TSLA",
+          "filled_qty": 17.9846,
+          "filled_avg_price": 413.51,
+          "notional": 7436.83,
+          "status": "filled",
+          "submitted_at": "2026-12-01 09:00:15.317105+00:00",
+          "filled_at": "2026-12-01 14:32:24.460224+00:00"
+        },
         {
           "ai": "claude",
           "label": "Claude",
