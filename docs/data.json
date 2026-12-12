@@ -4,11 +4,11 @@
       "name": "gemini",
       "label": "Gemini",
       "accent": "blue",
-      "total_equity": 92513.86,
-      "total_ret_pct": -7.49,
-      "portfolio_value": 91586.54,
+      "total_equity": 94961.47,
+      "total_ret_pct": -5.04,
+      "portfolio_value": 94034.15,
       "cost_basis": 116295.14,
-      "ret_pct": -21.25,
+      "ret_pct": -19.14,
       "days_first": 26,
       "n_positions": 4,
       "cash": 927.32,
@@ -20,41 +20,41 @@
           "ticker": "AMZN",
           "qty": 109.1063,
           "avg_entry_price": 247.47,
-          "current_price": 249.89,
-          "market_value": 27264.57,
+          "current_price": 252.39,
+          "market_value": 27537.33,
           "cost_basis": 26999.99,
-          "pl_usd": 264.58,
-          "pl_pct": 0.98
+          "pl_usd": 537.34,
+          "pl_pct": 1.99
         },
         {
           "ticker": "AVGO",
           "qty": 77.6787,
           "avg_entry_price": 358.78,
-          "current_price": 322.66,
-          "market_value": 25063.83,
+          "current_price": 350.8,
+          "market_value": 27249.7,
           "cost_basis": 27869.58,
-          "pl_usd": -2805.75,
-          "pl_pct": -10.07
+          "pl_usd": -619.88,
+          "pl_pct": -2.22
         },
         {
           "ticker": "GOOGL",
           "qty": 84.5784,
           "avg_entry_price": 365.27,
-          "current_price": 271.98,
-          "market_value": 23003.63,
+          "current_price": 268.85,
+          "market_value": 22738.9,
           "cost_basis": 30894.22,
-          "pl_usd": -7890.59,
-          "pl_pct": -25.54
+          "pl_usd": -8155.32,
+          "pl_pct": -26.4
         },
         {
           "ticker": "NVDA",
           "qty": 129.4458,
           "avg_entry_price": 235.86,
-          "current_price": 125.57,
-          "market_value": 16254.51,
+          "current_price": 127.53,
+          "market_value": 16508.22,
           "cost_basis": 30531.35,
-          "pl_usd": -14276.84,
-          "pl_pct": -46.76
+          "pl_usd": -14023.13,
+          "pl_pct": -45.93
         }
       ],
       "is_leveraged": false,
@@ -64,11 +64,11 @@
       "name": "claude",
       "label": "Claude",
       "accent": "orange",
-      "total_equity": 91984.73,
-      "total_ret_pct": -8.02,
-      "portfolio_value": 90213.16,
+      "total_equity": 93415.35,
+      "total_ret_pct": -6.58,
+      "portfolio_value": 91643.78,
       "cost_basis": 104276.29,
-      "ret_pct": -13.49,
+      "ret_pct": -12.11,
       "days_first": 29,
       "n_positions": 4,
       "cash": 1771.57,
@@ -80,41 +80,41 @@
           "ticker": "META",
           "qty": 37.9591,
           "avg_entry_price": 703.92,
-          "current_price": 649.34,
-          "market_value": 24648.37,
+          "current_price": 687.34,
+          "market_value": 26090.81,
           "cost_basis": 26720.12,
-          "pl_usd": -2071.75,
-          "pl_pct": -7.75
+          "pl_usd": -629.31,
+          "pl_pct": -2.36
         },
         {
           "ticker": "MSFT",
           "qty": 52.6207,
           "avg_entry_price": 497.77,
-          "current_price": 441.6,
-          "market_value": 23237.29,
+          "current_price": 439.91,
+          "market_value": 23148.36,
           "cost_basis": 26192.93,
-          "pl_usd": -2955.64,
-          "pl_pct": -11.28
+          "pl_usd": -3044.57,
+          "pl_pct": -11.62
         },
         {
           "ticker": "GOOGL",
           "qty": 79.1263,
           "avg_entry_price": 351.24,
-          "current_price": 271.98,
-          "market_value": 21520.77,
+          "current_price": 268.85,
+          "market_value": 21273.11,
           "cost_basis": 27792.03,
-          "pl_usd": -6271.26,
-          "pl_pct": -22.56
+          "pl_usd": -6518.92,
+          "pl_pct": -23.46
         },
         {
           "ticker": "NVDA",
           "qty": 165.6983,
           "avg_entry_price": 142.25,
-          "current_price": 125.57,
-          "market_value": 20806.73,
+          "current_price": 127.53,
+          "market_value": 21131.5,
           "cost_basis": 23571.21,
-          "pl_usd": -2764.48,
-          "pl_pct": -11.73
+          "pl_usd": -2439.71,
+          "pl_pct": -10.35
         }
       ],
       "is_leveraged": false,
@@ -124,14 +124,14 @@
       "name": "chatgpt",
       "label": "ChatGPT",
       "accent": "emerald",
-      "total_equity": 82277.72,
-      "total_ret_pct": -17.72,
-      "portfolio_value": 82278.09,
-      "cost_basis": 85635.75,
-      "ret_pct": -3.92,
-      "days_first": 69,
-      "n_positions": 5,
-      "cash": -0.37,
+      "total_equity": 82172.39,
+      "total_ret_pct": -17.83,
+      "portfolio_value": 65278.03,
+      "cost_basis": 67874.14,
+      "ret_pct": -3.82,
+      "days_first": 70,
+      "n_positions": 4,
+      "cash": 16894.36,
       "spent_usd": 1.74,
       "budget_usd": 10.0,
       "budget_pct": 17.4,
@@ -140,51 +140,41 @@
           "ticker": "AMZN",
           "qty": 80.3049,
           "avg_entry_price": 249.05,
-          "current_price": 249.89,
-          "market_value": 20067.38,
+          "current_price": 252.39,
+          "market_value": 20268.14,
           "cost_basis": 20000.0,
-          "pl_usd": 67.38,
-          "pl_pct": 0.34
+          "pl_usd": 268.14,
+          "pl_pct": 1.34
         },
         {
           "ticker": "MSFT",
           "qty": 42.8706,
           "avg_entry_price": 466.52,
-          "current_price": 441.6,
-          "market_value": 18931.66,
+          "current_price": 439.91,
+          "market_value": 18859.21,
           "cost_basis": 19999.99,
-          "pl_usd": -1068.33,
-          "pl_pct": -5.34
-        },
-        {
-          "ticker": "NVDA",
-          "qty": 134.3759,
-          "avg_entry_price": 132.18,
-          "current_price": 125.57,
-          "market_value": 16873.59,
-          "cost_basis": 17761.6,
-          "pl_usd": -888.01,
-          "pl_pct": -5.0
+          "pl_usd": -1140.78,
+          "pl_pct": -5.7
         },
         {
           "ticker": "AAPL",
           "qty": 42.7323,
           "avg_entry_price": 351.02,
-          "current_price": 341.43,
-          "market_value": 14590.11,
+          "current_price": 338.65,
+          "market_value": 14471.31,
           "cost_basis": 14999.96,
-          "pl_usd": -409.85,
-          "pl_pct": -2.73
+          "pl_usd": -528.65,
+          "pl_pct": -3.52
         },
         {
           "ticker": "GOOGL",
           "qty": 43.442,
           "avg_entry_price": 296.35,
-          "current_price": 271.98,
-          "market_value": 11815.35,
+          "current_price": 268.85,
+          "market_value": 11679.37,
           "cost_basis": 12874.19,
-          "pl_usd": -1058.84,
-          "pl_pct": -8.22
+          "pl_usd": -1194.82,
+          "pl_pct": -9.28
         }
       ],
       "is_leveraged": false,
@@ -193,177 +183,43 @@
   ],
   "today_decisions": {
     "chatgpt": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "ai": "chatgpt",
       "label": "ChatGPT",
-      "action": "SELL",
-      "ticker": "NVDA",
-      "amount": null,
-      "reason": "Trim the highest volatility loser, lock profit and reduce AI concentration amid tech risk-off and broken momentum.",
-      "confidence": 4,
-      "nav_before": 81691.83,
-      "cash_before": -0.36,
-      "research": {
-        "candidates": [
-          {
-            "ticker": "MSFT",
-            "bull": "MSFT looks like a high-quality dip \u2014 strong margins, heavy FCF, and forward P/E near 18 make it a plausible rebound candidate after the recent oversold move.",
-            "bear": "MSFT has been in a clear down leg from November highs and could continue lower if macro risk or cloud softness persists, leaving short-term bounces vulnerable to fade.",
-            "lean": "BUY"
-          },
-          {
-            "ticker": "NVDA",
-            "bull": "Nvidia remains the leader in AI GPUs and long-term secular demand supports buying dips into deep weakness.",
-            "bear": "The stock is the focal point of the current tech sell-off, faces export-control/political risks and momentum is broken (large 5d decline), so more downside is possible before a sustainable base.",
-            "lean": "SELL"
-          },
-          {
-            "ticker": "AAPL",
-            "bull": "Apple\u2019s services and cash flow provide defensive support and recent pullback has left valuation reasonable for a holiday-season bounce.",
-            "bear": "Hardware demand or guidance risks around iPhone could prolong weakness; the stock has lost near-term momentum and may test lower support.",
-            "lean": "HOLD"
-          }
-        ],
-        "summary": "Tech-wide risk-off; prefer trimming the highest-volatility loser (NVDA) today and keeping/looking to buy quality dip (MSFT) later.",
-        "preferred_action": "SELL",
-        "preferred_ticker": "NVDA",
-        "tools_used": [
-          {
-            "name": "get_history",
-            "args": {
-              "ticker": "MSFT",
-              "days": 30
-            }
-          },
-          {
-            "name": "get_history",
-            "args": {
-              "ticker": "NVDA",
-              "days": 30
-            }
-          },
-          {
-            "name": "get_history",
-            "args": {
-              "ticker": "AAPL",
-              "days": 30
-            }
-          },
-          {
-            "name": "get_financials",
-            "args": {
-              "ticker": "MSFT"
-            }
-          },
-          {
-            "name": "get_news",
-            "args": {
-              "ticker": "NVDA",
-              "n": 5
-            }
-          }
-        ]
-      },
-      "tokens": {
-        "input": 24919,
-        "output": 3284
-      },
-      "cost_usd": 0.0128,
-      "order": {
-        "order_id": "245a047c-0b0c-4c7f-bc58-4d5945fc8880",
-        "status": "orderstatus.accepted"
-      },
-      "dry_run": false,
-      "submitted_at": "2026-12-11T06:42:38.062026+00:00"
-    },
-    "claude": {
-      "date": "2026-12-11",
-      "ai": "claude",
-      "label": "Claude",
-      "action": "HOLD",
+      "action": "ERROR",
       "ticker": null,
       "amount": null,
-      "reason": "Cash-constrained; NVDA bull case strong but insufficient dry powder to execute meaningfully.",
-      "confidence": 4,
-      "nav_before": 90939.73,
-      "cash_before": 1771.57,
-      "research": {
-        "candidates": [
-          {
-            "ticker": "NVDA",
-            "bull": "85% upside to analyst target (232.59) from oversold 125.57; strong buy consensus (1.66); tech selloff is likely overdone capitulation.",
-            "bear": "Down 16.6% in 5 days; RSI 41 suggests further weakness possible; macro headwinds may persist.",
-            "lean": "BUY"
-          },
-          {
-            "ticker": "MSFT",
-            "bull": "RSI 30 capitulation with 44% upside to analyst target (636); strong buy consensus (1.34); macro bounce should benefit software.",
-            "bear": "Already 23% of NAV in portfolio; macro uncertainty persists; $441 is not yet a confirmed bottom.",
-            "lean": "HOLD"
-          },
-          {
-            "ticker": "META",
-            "bull": "Only -0.28% 1d, +3.48% 5d relative strength; analyst target 843 (30% upside); strong buy consensus (1.39).",
-            "bear": "RSI 62.9 is extended; already 27% of NAV; potential pullback target.",
-            "lean": "HOLD"
-          }
-        ],
-        "summary": "Market in broad selloff with capitulation signals (MSFT RSI 30, NVDA -16.6% 5d); NVDA offers extreme risk/reward asymmetry despite weakness, but tight cash ($1.77k) constrains execution.",
-        "preferred_action": "HOLD",
-        "preferred_ticker": null,
-        "tools_used": [
-          {
-            "name": "read_own_trades",
-            "args": {
-              "ai": "claude",
-              "n": 5
-            }
-          },
-          {
-            "name": "get_news",
-            "args": {
-              "ticker": "NVDA",
-              "n": 3
-            }
-          },
-          {
-            "name": "get_history",
-            "args": {
-              "ticker": "AVGO",
-              "days": 14
-            }
-          },
-          {
-            "name": "get_analyst_ratings",
-            "args": {
-              "ticker": "NVDA"
-            }
-          },
-          {
-            "name": "get_analyst_ratings",
-            "args": {
-              "ticker": "META"
-            }
-          },
-          {
-            "name": "get_analyst_ratings",
-            "args": {
-              "ticker": "MSFT"
-            }
-          }
-        ]
-      },
-      "tokens": {
-        "input": 16204,
-        "output": 1883
-      },
-      "cost_usd": 0.0256,
+      "reason": "agent error: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "confidence": null,
+      "nav_before": 82172.75,
+      "cash_before": 16894.72,
+      "research": null,
+      "tokens": null,
+      "cost_usd": 0.0,
       "order": null,
       "dry_run": false,
-      "submitted_at": "2026-12-11T06:42:55.423581+00:00"
+      "submitted_at": "2026-12-12T07:09:02.676416+00:00"
+    },
+    "claude": {
+      "date": "2026-12-12",
+      "ai": "claude",
+      "label": "Claude",
+      "action": "ERROR",
+      "ticker": null,
+      "amount": null,
+      "reason": "agent error: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwQqhvQEzas191WhKgxk, path: /v1/messages, type: invalid_request_error)",
+      "confidence": null,
+      "nav_before": 93415.35,
+      "cash_before": 1771.57,
+      "research": null,
+      "tokens": null,
+      "cost_usd": 0.0,
+      "order": null,
+      "dry_run": false,
+      "submitted_at": "2026-12-12T07:09:03.439209+00:00"
     },
     "gemini": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "ai": "gemini",
       "label": "Gemini",
       "action": "ERROR",
@@ -371,14 +227,14 @@
       "amount": null,
       "reason": "agent error: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'g",
       "confidence": null,
-      "nav_before": 91431.39,
+      "nav_before": 94961.48,
       "cash_before": 927.32,
       "research": null,
       "tokens": null,
       "cost_usd": 0.0,
       "order": null,
       "dry_run": false,
-      "submitted_at": "2026-12-11T07:12:45.936489+00:00"
+      "submitted_at": "2026-12-12T07:09:03.849921+00:00"
     }
   },
   "chart_series": [
@@ -1081,6 +937,11 @@
           "date": "2026-12-11",
           "ret_pct": -17.72,
           "portfolio_value": 82277.71
+        },
+        {
+          "date": "2026-12-12",
+          "ret_pct": -17.83,
+          "portfolio_value": 82172.39
         }
       ],
       "is_benchmark": false
@@ -1784,6 +1645,11 @@
           "date": "2026-12-11",
           "ret_pct": -8.02,
           "portfolio_value": 91984.73
+        },
+        {
+          "date": "2026-12-12",
+          "ret_pct": -6.58,
+          "portfolio_value": 93415.35
         }
       ],
       "is_benchmark": false
@@ -2487,6 +2353,11 @@
           "date": "2026-12-11",
           "ret_pct": -7.49,
           "portfolio_value": 92513.85
+        },
+        {
+          "date": "2026-12-12",
+          "ret_pct": -5.04,
+          "portfolio_value": 94961.48
         }
       ],
       "is_benchmark": false
@@ -3190,6 +3061,11 @@
           "date": "2026-12-11",
           "ret_pct": -14.17,
           "portfolio_value": 85829.8
+        },
+        {
+          "date": "2026-12-12",
+          "ret_pct": -13.09,
+          "portfolio_value": 86911.16
         }
       ],
       "is_benchmark": true
@@ -3229,6 +3105,19 @@
       "label": "ChatGPT",
       "accent": "emerald",
       "orders": [
+        {
+          "ai": "chatgpt",
+          "label": "ChatGPT",
+          "order_id": "245a047c-0b0c-4c7f-bc58-4d5945fc8880",
+          "side": "sell",
+          "symbol": "NVDA",
+          "filled_qty": 134.3759,
+          "filled_avg_price": 125.73,
+          "notional": 16895.09,
+          "status": "filled",
+          "submitted_at": "2026-12-11 09:01:06.624459+00:00",
+          "filled_at": "2026-12-11 14:31:01.623554+00:00"
+        },
         {
           "ai": "chatgpt",
           "label": "ChatGPT",
