@@ -4,11 +4,11 @@
       "name": "gemini",
       "label": "Gemini",
       "accent": "blue",
-      "total_equity": 94661.7,
-      "total_ret_pct": -5.34,
-      "portfolio_value": 93734.38,
+      "total_equity": 94766.84,
+      "total_ret_pct": -5.23,
+      "portfolio_value": 93839.52,
       "cost_basis": 116295.14,
-      "ret_pct": -19.4,
+      "ret_pct": -19.31,
       "days_first": 26,
       "n_positions": 4,
       "cash": 927.32,
@@ -20,41 +20,41 @@
           "ticker": "AMZN",
           "qty": 109.1063,
           "avg_entry_price": 247.47,
-          "current_price": 255.51,
-          "market_value": 27877.74,
+          "current_price": 255.48,
+          "market_value": 27874.47,
           "cost_basis": 26999.99,
-          "pl_usd": 877.75,
-          "pl_pct": 3.25
+          "pl_usd": 874.48,
+          "pl_pct": 3.24
         },
         {
           "ticker": "AVGO",
           "qty": 77.6787,
           "avg_entry_price": 358.78,
-          "current_price": 352.82,
-          "market_value": 27406.62,
+          "current_price": 353.96,
+          "market_value": 27495.17,
           "cost_basis": 27869.58,
-          "pl_usd": -462.96,
-          "pl_pct": -1.66
+          "pl_usd": -374.41,
+          "pl_pct": -1.34
         },
         {
           "ticker": "GOOGL",
           "qty": 84.5784,
           "avg_entry_price": 365.27,
-          "current_price": 267.41,
-          "market_value": 22616.86,
+          "current_price": 267.42,
+          "market_value": 22617.95,
           "cost_basis": 30894.22,
-          "pl_usd": -8277.36,
+          "pl_usd": -8276.27,
           "pl_pct": -26.79
         },
         {
           "ticker": "NVDA",
           "qty": 129.4458,
           "avg_entry_price": 235.86,
-          "current_price": 122.31,
-          "market_value": 15833.16,
+          "current_price": 122.46,
+          "market_value": 15851.93,
           "cost_basis": 30531.35,
-          "pl_usd": -14698.19,
-          "pl_pct": -48.14
+          "pl_usd": -14679.42,
+          "pl_pct": -48.08
         }
       ],
       "is_leveraged": false,
@@ -64,11 +64,11 @@
       "name": "claude",
       "label": "Claude",
       "accent": "orange",
-      "total_equity": 91257.69,
-      "total_ret_pct": -8.74,
-      "portfolio_value": 89486.12,
+      "total_equity": 91294.25,
+      "total_ret_pct": -8.71,
+      "portfolio_value": 89522.68,
       "cost_basis": 104276.29,
-      "ret_pct": -14.18,
+      "ret_pct": -14.15,
       "days_first": 29,
       "n_positions": 4,
       "cash": 1771.57,
@@ -80,41 +80,41 @@
           "ticker": "META",
           "qty": 37.9591,
           "avg_entry_price": 703.92,
-          "current_price": 667.0,
-          "market_value": 25318.72,
+          "current_price": 668.36,
+          "market_value": 25370.23,
           "cost_basis": 26720.12,
-          "pl_usd": -1401.4,
-          "pl_pct": -5.24
+          "pl_usd": -1349.89,
+          "pl_pct": -5.05
         },
         {
           "ticker": "MSFT",
           "qty": 52.6207,
           "avg_entry_price": 497.77,
-          "current_price": 432.17,
-          "market_value": 22741.08,
+          "current_price": 431.41,
+          "market_value": 22701.08,
           "cost_basis": 26192.93,
-          "pl_usd": -3451.85,
-          "pl_pct": -13.18
+          "pl_usd": -3491.85,
+          "pl_pct": -13.33
         },
         {
           "ticker": "GOOGL",
           "qty": 79.1263,
           "avg_entry_price": 351.24,
-          "current_price": 267.41,
-          "market_value": 21158.93,
+          "current_price": 267.42,
+          "market_value": 21159.96,
           "cost_basis": 27792.03,
-          "pl_usd": -6633.1,
-          "pl_pct": -23.87
+          "pl_usd": -6632.07,
+          "pl_pct": -23.86
         },
         {
           "ticker": "NVDA",
           "qty": 165.6983,
           "avg_entry_price": 142.25,
-          "current_price": 122.31,
-          "market_value": 20267.39,
+          "current_price": 122.46,
+          "market_value": 20291.41,
           "cost_basis": 23571.21,
-          "pl_usd": -3303.82,
-          "pl_pct": -14.02
+          "pl_usd": -3279.8,
+          "pl_pct": -13.91
         }
       ],
       "is_leveraged": false,
@@ -124,11 +124,11 @@
       "name": "chatgpt",
       "label": "ChatGPT",
       "accent": "emerald",
-      "total_equity": 81695.34,
-      "total_ret_pct": -18.3,
-      "portfolio_value": 64800.98,
+      "total_equity": 81666.26,
+      "total_ret_pct": -18.33,
+      "portfolio_value": 64771.9,
       "cost_basis": 67874.14,
-      "ret_pct": -4.53,
+      "ret_pct": -4.57,
       "days_first": 71,
       "n_positions": 4,
       "cash": 16894.36,
@@ -140,41 +140,41 @@
           "ticker": "AMZN",
           "qty": 80.3049,
           "avg_entry_price": 249.05,
-          "current_price": 255.51,
-          "market_value": 20518.69,
+          "current_price": 255.48,
+          "market_value": 20516.29,
           "cost_basis": 20000.0,
-          "pl_usd": 518.69,
-          "pl_pct": 2.59
+          "pl_usd": 516.29,
+          "pl_pct": 2.58
         },
         {
           "ticker": "MSFT",
           "qty": 42.8706,
           "avg_entry_price": 466.52,
-          "current_price": 432.17,
-          "market_value": 18527.39,
+          "current_price": 431.41,
+          "market_value": 18494.81,
           "cost_basis": 19999.99,
-          "pl_usd": -1472.6,
-          "pl_pct": -7.36
+          "pl_usd": -1505.18,
+          "pl_pct": -7.53
         },
         {
           "ticker": "AAPL",
           "qty": 42.7323,
           "avg_entry_price": 351.02,
-          "current_price": 330.86,
-          "market_value": 14138.21,
+          "current_price": 330.98,
+          "market_value": 14143.55,
           "cost_basis": 14999.96,
-          "pl_usd": -861.75,
-          "pl_pct": -5.75
+          "pl_usd": -856.41,
+          "pl_pct": -5.71
         },
         {
           "ticker": "GOOGL",
           "qty": 43.442,
           "avg_entry_price": 296.35,
-          "current_price": 267.41,
-          "market_value": 11616.69,
+          "current_price": 267.42,
+          "market_value": 11617.25,
           "cost_basis": 12874.19,
-          "pl_usd": -1257.5,
-          "pl_pct": -9.77
+          "pl_usd": -1256.94,
+          "pl_pct": -9.76
         }
       ],
       "is_leveraged": false,
@@ -945,8 +945,8 @@
         },
         {
           "date": "2026-12-15",
-          "ret_pct": -18.3,
-          "portfolio_value": 81695.34
+          "ret_pct": -18.33,
+          "portfolio_value": 81666.26
         }
       ],
       "is_benchmark": false
@@ -1658,8 +1658,8 @@
         },
         {
           "date": "2026-12-15",
-          "ret_pct": -8.74,
-          "portfolio_value": 91257.68
+          "ret_pct": -8.71,
+          "portfolio_value": 91294.26
         }
       ],
       "is_benchmark": false
@@ -2371,8 +2371,8 @@
         },
         {
           "date": "2026-12-15",
-          "ret_pct": -5.34,
-          "portfolio_value": 94661.7
+          "ret_pct": -5.23,
+          "portfolio_value": 94766.85
         }
       ],
       "is_benchmark": false
@@ -3084,8 +3084,8 @@
         },
         {
           "date": "2026-12-15",
-          "ret_pct": -13.99,
-          "portfolio_value": 86012.72
+          "ret_pct": -13.93,
+          "portfolio_value": 86067.24
         }
       ],
       "is_benchmark": true
