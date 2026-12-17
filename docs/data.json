@@ -191,14 +191,14 @@
       "amount": null,
       "reason": "agent error: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
       "confidence": null,
-      "nav_before": 80741.14,
+      "nav_before": 80733.12,
       "cash_before": 16894.36,
       "research": null,
       "tokens": null,
       "cost_usd": 0.0,
       "order": null,
       "dry_run": false,
-      "submitted_at": "2026-12-16T07:04:44.903715+00:00"
+      "submitted_at": "2026-12-16T22:15:53.348324+00:00"
     },
     "claude": {
       "date": "2026-12-16",
@@ -207,16 +207,16 @@
       "action": "ERROR",
       "ticker": null,
       "amount": null,
-      "reason": "agent error: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4ykLgh3kiWnqVYznd4c, path: /v1/messages, type: invalid_request_error)",
+      "reason": "agent error: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci6BECpEWBuoo1QgoiSNh, path: /v1/messages, type: invalid_request_error)",
       "confidence": null,
-      "nav_before": 90057.62,
+      "nav_before": 91499.16,
       "cash_before": 1771.57,
       "research": null,
       "tokens": null,
       "cost_usd": 0.0,
       "order": null,
       "dry_run": false,
-      "submitted_at": "2026-12-16T07:04:45.325190+00:00"
+      "submitted_at": "2026-12-16T22:15:54.011590+00:00"
     },
     "gemini": {
       "date": "2026-12-16",
@@ -227,14 +227,14 @@
       "amount": null,
       "reason": "agent error: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'g",
       "confidence": null,
-      "nav_before": 93808.27,
+      "nav_before": 95075.22,
       "cash_before": 927.32,
       "research": null,
       "tokens": null,
       "cost_usd": 0.0,
       "order": null,
       "dry_run": false,
-      "submitted_at": "2026-12-16T07:04:45.660523+00:00"
+      "submitted_at": "2026-12-16T22:15:54.366764+00:00"
     }
   },
   "chart_series": [
@@ -950,6 +950,11 @@
         },
         {
           "date": "2026-12-16",
+          "ret_pct": NaN,
+          "portfolio_value": NaN
+        },
+        {
+          "date": "2026-12-17",
           "ret_pct": NaN,
           "portfolio_value": NaN
         }
@@ -1670,6 +1675,11 @@
           "date": "2026-12-16",
           "ret_pct": NaN,
           "portfolio_value": NaN
+        },
+        {
+          "date": "2026-12-17",
+          "ret_pct": NaN,
+          "portfolio_value": NaN
         }
       ],
       "is_benchmark": false
@@ -2388,6 +2398,11 @@
           "date": "2026-12-16",
           "ret_pct": NaN,
           "portfolio_value": NaN
+        },
+        {
+          "date": "2026-12-17",
+          "ret_pct": NaN,
+          "portfolio_value": NaN
         }
       ],
       "is_benchmark": false
@@ -3104,6 +3119,11 @@
         },
         {
           "date": "2026-12-16",
+          "ret_pct": NaN,
+          "portfolio_value": NaN
+        },
+        {
+          "date": "2026-12-17",
           "ret_pct": NaN,
           "portfolio_value": NaN
         }
