@@ -129,7 +129,7 @@
       "portfolio_value": 65869.95,
       "cost_basis": 67874.14,
       "ret_pct": -2.95,
-      "days_first": 72,
+      "days_first": 73,
       "n_positions": 4,
       "cash": 16894.36,
       "spent_usd": 1.74,
@@ -957,6 +957,11 @@
           "date": "2026-12-17",
           "ret_pct": -17.24,
           "portfolio_value": 82764.3
+        },
+        {
+          "date": "2026-12-18",
+          "ret_pct": -17.24,
+          "portfolio_value": 82764.3
         }
       ],
       "is_benchmark": false
@@ -1678,6 +1683,11 @@
         },
         {
           "date": "2026-12-17",
+          "ret_pct": -3.42,
+          "portfolio_value": 96575.48
+        },
+        {
+          "date": "2026-12-18",
           "ret_pct": -3.42,
           "portfolio_value": 96575.48
         }
@@ -2403,6 +2413,11 @@
           "date": "2026-12-17",
           "ret_pct": 0.96,
           "portfolio_value": 100962.61
+        },
+        {
+          "date": "2026-12-18",
+          "ret_pct": 0.96,
+          "portfolio_value": 100962.61
         }
       ],
       "is_benchmark": false
@@ -3124,6 +3139,11 @@
         },
         {
           "date": "2026-12-17",
+          "ret_pct": -9.45,
+          "portfolio_value": 90550.04
+        },
+        {
+          "date": "2026-12-18",
           "ret_pct": -9.45,
           "portfolio_value": 90550.04
         }
