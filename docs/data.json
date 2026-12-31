@@ -1,60 +1,60 @@
 {
   "leaderboard": [
     {
-      "name": "chatgpt",
-      "label": "ChatGPT",
-      "accent": "emerald",
-      "total_equity": NaN,
-      "total_ret_pct": NaN,
-      "portfolio_value": NaN,
-      "cost_basis": 67874.14,
-      "ret_pct": NaN,
-      "days_first": 78,
+      "name": "gemini",
+      "label": "Gemini",
+      "accent": "blue",
+      "total_equity": 102714.8,
+      "total_ret_pct": 2.71,
+      "portfolio_value": 101787.48,
+      "cost_basis": 116295.14,
+      "ret_pct": -12.47,
+      "days_first": 26,
       "n_positions": 4,
-      "cash": 16894.36,
-      "spent_usd": 1.74,
+      "cash": 927.32,
+      "spent_usd": 0.34,
       "budget_usd": 10.0,
-      "budget_pct": 17.4,
+      "budget_pct": 3.4,
       "positions": [
         {
-          "ticker": "AAPL",
-          "qty": 42.7323,
-          "avg_entry_price": 351.02,
-          "current_price": NaN,
-          "market_value": NaN,
-          "cost_basis": 14999.96,
-          "pl_usd": NaN,
-          "pl_pct": NaN
+          "ticker": "AVGO",
+          "qty": 77.6787,
+          "avg_entry_price": 358.78,
+          "current_price": 393.69,
+          "market_value": 30581.35,
+          "cost_basis": 27869.58,
+          "pl_usd": 2711.77,
+          "pl_pct": 9.73
         },
         {
           "ticker": "AMZN",
-          "qty": 80.3049,
-          "avg_entry_price": 249.05,
-          "current_price": NaN,
-          "market_value": NaN,
-          "cost_basis": 20000.0,
-          "pl_usd": NaN,
-          "pl_pct": NaN
+          "qty": 109.1063,
+          "avg_entry_price": 247.47,
+          "current_price": 271.84,
+          "market_value": 29659.45,
+          "cost_basis": 26999.99,
+          "pl_usd": 2659.46,
+          "pl_pct": 9.85
         },
         {
           "ticker": "GOOGL",
-          "qty": 43.442,
-          "avg_entry_price": 296.35,
-          "current_price": NaN,
-          "market_value": NaN,
-          "cost_basis": 12874.19,
-          "pl_usd": NaN,
-          "pl_pct": NaN
+          "qty": 84.5784,
+          "avg_entry_price": 365.27,
+          "current_price": 282.05,
+          "market_value": 23855.33,
+          "cost_basis": 30894.22,
+          "pl_usd": -7038.89,
+          "pl_pct": -22.78
         },
         {
-          "ticker": "MSFT",
-          "qty": 42.8706,
-          "avg_entry_price": 466.52,
-          "current_price": NaN,
-          "market_value": NaN,
-          "cost_basis": 19999.99,
-          "pl_usd": NaN,
-          "pl_pct": NaN
+          "ticker": "NVDA",
+          "qty": 129.4458,
+          "avg_entry_price": 235.86,
+          "current_price": 136.67,
+          "market_value": 17691.35,
+          "cost_basis": 30531.35,
+          "pl_usd": -12840.0,
+          "pl_pct": -42.06
         }
       ],
       "is_leveraged": false,
@@ -64,11 +64,11 @@
       "name": "claude",
       "label": "Claude",
       "accent": "orange",
-      "total_equity": NaN,
-      "total_ret_pct": NaN,
-      "portfolio_value": NaN,
+      "total_equity": 97823.2,
+      "total_ret_pct": -2.18,
+      "portfolio_value": 96051.63,
       "cost_basis": 104276.29,
-      "ret_pct": NaN,
+      "ret_pct": -7.89,
       "days_first": 29,
       "n_positions": 4,
       "cash": 1771.57,
@@ -77,104 +77,104 @@
       "budget_pct": 32.6,
       "positions": [
         {
-          "ticker": "GOOGL",
-          "qty": 79.1263,
-          "avg_entry_price": 351.24,
-          "current_price": NaN,
-          "market_value": NaN,
-          "cost_basis": 27792.03,
-          "pl_usd": NaN,
-          "pl_pct": NaN
-        },
-        {
           "ticker": "META",
           "qty": 37.9591,
           "avg_entry_price": 703.92,
-          "current_price": NaN,
-          "market_value": NaN,
+          "current_price": 705.19,
+          "market_value": 26768.38,
           "cost_basis": 26720.12,
-          "pl_usd": NaN,
-          "pl_pct": NaN
+          "pl_usd": 48.26,
+          "pl_pct": 0.18
         },
         {
           "ticker": "MSFT",
           "qty": 52.6207,
           "avg_entry_price": 497.77,
-          "current_price": NaN,
-          "market_value": NaN,
+          "current_price": 462.17,
+          "market_value": 24319.7,
           "cost_basis": 26192.93,
-          "pl_usd": NaN,
-          "pl_pct": NaN
+          "pl_usd": -1873.23,
+          "pl_pct": -7.15
         },
         {
           "ticker": "NVDA",
           "qty": 165.6983,
           "avg_entry_price": 142.25,
-          "current_price": NaN,
-          "market_value": NaN,
+          "current_price": 136.67,
+          "market_value": 22645.98,
           "cost_basis": 23571.21,
-          "pl_usd": NaN,
-          "pl_pct": NaN
+          "pl_usd": -925.23,
+          "pl_pct": -3.93
+        },
+        {
+          "ticker": "GOOGL",
+          "qty": 79.1263,
+          "avg_entry_price": 351.24,
+          "current_price": 282.05,
+          "market_value": 22317.57,
+          "cost_basis": 27792.03,
+          "pl_usd": -5474.46,
+          "pl_pct": -19.7
         }
       ],
       "is_leveraged": false,
       "rank": 2
     },
     {
-      "name": "gemini",
-      "label": "Gemini",
-      "accent": "blue",
-      "total_equity": NaN,
-      "total_ret_pct": NaN,
-      "portfolio_value": NaN,
-      "cost_basis": 116295.14,
-      "ret_pct": NaN,
-      "days_first": 26,
+      "name": "chatgpt",
+      "label": "ChatGPT",
+      "accent": "emerald",
+      "total_equity": 85318.89,
+      "total_ret_pct": -14.68,
+      "portfolio_value": 68424.53,
+      "cost_basis": 67874.14,
+      "ret_pct": 0.81,
+      "days_first": 79,
       "n_positions": 4,
-      "cash": 927.32,
-      "spent_usd": 0.34,
+      "cash": 16894.36,
+      "spent_usd": 1.74,
       "budget_usd": 10.0,
-      "budget_pct": 3.4,
+      "budget_pct": 17.4,
       "positions": [
         {
           "ticker": "AMZN",
-          "qty": 109.1063,
-          "avg_entry_price": 247.47,
-          "current_price": NaN,
-          "market_value": NaN,
-          "cost_basis": 26999.99,
-          "pl_usd": NaN,
-          "pl_pct": NaN
+          "qty": 80.3049,
+          "avg_entry_price": 249.05,
+          "current_price": 271.84,
+          "market_value": 21830.07,
+          "cost_basis": 20000.0,
+          "pl_usd": 1830.07,
+          "pl_pct": 9.15
         },
         {
-          "ticker": "AVGO",
-          "qty": 77.6787,
-          "avg_entry_price": 358.78,
-          "current_price": NaN,
-          "market_value": NaN,
-          "cost_basis": 27869.58,
-          "pl_usd": NaN,
-          "pl_pct": NaN
+          "ticker": "MSFT",
+          "qty": 42.8706,
+          "avg_entry_price": 466.52,
+          "current_price": 462.17,
+          "market_value": 19813.51,
+          "cost_basis": 19999.99,
+          "pl_usd": -186.48,
+          "pl_pct": -0.93
+        },
+        {
+          "ticker": "AAPL",
+          "qty": 42.7323,
+          "avg_entry_price": 351.02,
+          "current_price": 339.98,
+          "market_value": 14528.14,
+          "cost_basis": 14999.96,
+          "pl_usd": -471.82,
+          "pl_pct": -3.15
         },
         {
           "ticker": "GOOGL",
-          "qty": 84.5784,
-          "avg_entry_price": 365.27,
-          "current_price": NaN,
-          "market_value": NaN,
-          "cost_basis": 30894.22,
-          "pl_usd": NaN,
-          "pl_pct": NaN
-        },
-        {
-          "ticker": "NVDA",
-          "qty": 129.4458,
-          "avg_entry_price": 235.86,
-          "current_price": NaN,
-          "market_value": NaN,
-          "cost_basis": 30531.35,
-          "pl_usd": NaN,
-          "pl_pct": NaN
+          "qty": 43.442,
+          "avg_entry_price": 296.35,
+          "current_price": 282.05,
+          "market_value": 12252.81,
+          "cost_basis": 12874.19,
+          "pl_usd": -621.38,
+          "pl_pct": -4.83
         }
       ],
       "is_leveraged": false,
@@ -183,7 +183,7 @@
   ],
   "today_decisions": {
     "chatgpt": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "ai": "chatgpt",
       "label": "ChatGPT",
       "action": "ERROR",
@@ -191,35 +191,35 @@
       "amount": null,
       "reason": "agent error: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
       "confidence": null,
-      "nav_before": 85720.57,
+      "nav_before": 85290.43,
       "cash_before": 16894.36,
       "research": null,
       "tokens": null,
       "cost_usd": 0.0,
       "order": null,
       "dry_run": false,
-      "submitted_at": "2026-12-29T21:25:39.891297+00:00"
+      "submitted_at": "2026-12-30T20:50:39.769038+00:00"
     },
     "claude": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "ai": "claude",
       "label": "Claude",
       "action": "ERROR",
       "ticker": null,
       "amount": null,
-      "reason": "agent error: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWiuxqfZ1oU1fYmZsnTi, path: /v1/messages, type: invalid_request_error)",
+      "reason": "agent error: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiYa44rkQCzQxEQiq3XSo, path: /v1/messages, type: invalid_request_error)",
       "confidence": null,
-      "nav_before": 99260.88,
+      "nav_before": 97741.57,
       "cash_before": 1771.57,
       "research": null,
       "tokens": null,
       "cost_usd": 0.0,
       "order": null,
       "dry_run": false,
-      "submitted_at": "2026-12-29T21:25:40.444370+00:00"
+      "submitted_at": "2026-12-30T20:50:40.273082+00:00"
     },
     "gemini": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "ai": "gemini",
       "label": "Gemini",
       "action": "ERROR",
@@ -227,14 +227,14 @@
       "amount": null,
       "reason": "agent error: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'g",
       "confidence": null,
-      "nav_before": 103985.09,
+      "nav_before": 102727.93,
       "cash_before": 927.32,
       "research": null,
       "tokens": null,
       "cost_usd": 0.0,
       "order": null,
       "dry_run": false,
-      "submitted_at": "2026-12-29T21:25:40.944280+00:00"
+      "submitted_at": "2026-12-30T20:50:40.635209+00:00"
     }
   },
   "chart_series": [
@@ -1002,6 +1002,11 @@
           "date": "2026-12-30",
           "ret_pct": NaN,
           "portfolio_value": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "ret_pct": -14.68,
+          "portfolio_value": 85318.89
         }
       ],
       "is_benchmark": false
@@ -1770,6 +1775,11 @@
           "date": "2026-12-30",
           "ret_pct": NaN,
           "portfolio_value": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "ret_pct": -2.18,
+          "portfolio_value": 97823.21
         }
       ],
       "is_benchmark": false
@@ -2538,6 +2548,11 @@
           "date": "2026-12-30",
           "ret_pct": NaN,
           "portfolio_value": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "ret_pct": 2.71,
+          "portfolio_value": 102714.81
         }
       ],
       "is_benchmark": false
@@ -3306,6 +3321,11 @@
           "date": "2026-12-30",
           "ret_pct": NaN,
           "portfolio_value": NaN
+        },
+        {
+          "date": "2026-12-31",
+          "ret_pct": -9.15,
+          "portfolio_value": 90853.96
         }
       ],
       "is_benchmark": true
