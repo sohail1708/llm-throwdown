@@ -183,7 +183,7 @@
   ],
   "today_decisions": {
     "chatgpt": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "ai": "chatgpt",
       "label": "ChatGPT",
       "action": "ERROR",
@@ -191,35 +191,35 @@
       "amount": null,
       "reason": "agent error: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
       "confidence": null,
-      "nav_before": 85290.43,
+      "nav_before": 84808.76,
       "cash_before": 16894.36,
       "research": null,
       "tokens": null,
       "cost_usd": 0.0,
       "order": null,
       "dry_run": false,
-      "submitted_at": "2026-12-30T20:50:39.769038+00:00"
+      "submitted_at": "2026-12-31T20:59:08.091725+00:00"
     },
     "claude": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "ai": "claude",
       "label": "Claude",
       "action": "ERROR",
       "ticker": null,
       "amount": null,
-      "reason": "agent error: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiYa44rkQCzQxEQiq3XSo, path: /v1/messages, type: invalid_request_error)",
+      "reason": "agent error: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaUWSbEvUsyhFh9uCLJA, path: /v1/messages, type: invalid_request_error)",
       "confidence": null,
-      "nav_before": 97741.57,
+      "nav_before": 97169.12,
       "cash_before": 1771.57,
       "research": null,
       "tokens": null,
       "cost_usd": 0.0,
       "order": null,
       "dry_run": false,
-      "submitted_at": "2026-12-30T20:50:40.273082+00:00"
+      "submitted_at": "2026-12-31T20:59:08.433175+00:00"
     },
     "gemini": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "ai": "gemini",
       "label": "Gemini",
       "action": "ERROR",
@@ -227,14 +227,14 @@
       "amount": null,
       "reason": "agent error: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'g",
       "confidence": null,
-      "nav_before": 102727.93,
+      "nav_before": 101715.15,
       "cash_before": 927.32,
       "research": null,
       "tokens": null,
       "cost_usd": 0.0,
       "order": null,
       "dry_run": false,
-      "submitted_at": "2026-12-30T20:50:40.635209+00:00"
+      "submitted_at": "2026-12-31T20:59:08.661695+00:00"
     }
   },
   "chart_series": [
@@ -1005,6 +1005,11 @@
         },
         {
           "date": "2026-12-31",
+          "ret_pct": NaN,
+          "portfolio_value": NaN
+        },
+        {
+          "date": "2027-01-01",
           "ret_pct": NaN,
           "portfolio_value": NaN
         }
@@ -1780,6 +1785,11 @@
           "date": "2026-12-31",
           "ret_pct": NaN,
           "portfolio_value": NaN
+        },
+        {
+          "date": "2027-01-01",
+          "ret_pct": NaN,
+          "portfolio_value": NaN
         }
       ],
       "is_benchmark": false
@@ -2553,6 +2563,11 @@
           "date": "2026-12-31",
           "ret_pct": NaN,
           "portfolio_value": NaN
+        },
+        {
+          "date": "2027-01-01",
+          "ret_pct": NaN,
+          "portfolio_value": NaN
         }
       ],
       "is_benchmark": false
@@ -3324,6 +3339,11 @@
         },
         {
           "date": "2026-12-31",
+          "ret_pct": NaN,
+          "portfolio_value": NaN
+        },
+        {
+          "date": "2027-01-01",
           "ret_pct": NaN,
           "portfolio_value": NaN
         }
